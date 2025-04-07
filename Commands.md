@@ -16,7 +16,7 @@
      - **`music`**: Level 0
      - **`sunset`**: The Poolrooms
      - **`warp`**: Level 2
-   - For detailed information on each event's effects and conditions, visit the [Levels](https://github.com/SpacePotatoee/MinecraftFoundFootage/wiki/Levels) page.
+   - For detailed information on each event's effects and conditions, visit the [Levels](https://github.com/SpacePotatoee/SPBackrooms-Revamped/wiki/Levels) page.
 3. **`/gimmemyinventoryback <targets>`**
    - Restores the saved inventory of the specified targets from before they entered the Backrooms.
 
