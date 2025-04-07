@@ -7,14 +7,14 @@
 This wiki is dedicated to the details and documentation of the SPB-Revamped mod for version 1.0.2. Be sure to check for updates and new features in future releases
 
 ## Pages:
-[Commands](https://github.com/mporter012/WindowsInstallScript/wiki/Commands) \
-[Entities](https://github.com/mporter012/WindowsInstallScript/wiki/Entities) \
-[Items](https://github.com/mporter012/SPB-Revamped_Wiki/wiki/Items) \
-[Levels](https://github.com/mporter012/SPB-Revamped_Wiki/wiki/Levels) \
-[Mod Info](https://github.com/mporter012/SPB-Revamped_Wiki/wiki/Mod-Info)
+[Commands](https://github.com/SpacePotatoee/SPBackrooms-Revamped/wiki/Commands) \
+[Entities](https://github.com/SpacePotatoee/SPBackrooms-Revamped/wiki/Entities) \
+[Items](https://github.com/SpacePotatoee/SPBackrooms-Revamped/wiki/Items) \
+[Levels](https://github.com/SpacePotatoee/SPBackrooms-Revamped/wiki/Levels) \
+[Mod Info](https://github.com/SpacePotatoee/SPBackrooms-Revamped/wiki/Mod-Info)
 
 ## Introduction:
-Before playing the mod, make sure to check out the [Mod Info](https://github.com/SpacePotatoee/MinecraftFoundFootage/wiki/Mod-Info) page for details on dependencies and incompatibilities.
+Before playing the mod, make sure to check out the [Mod Info](https://github.com/SpacePotatoee/SPBackrooms-Revamped/wiki/Mod-Info) page for details on dependencies and incompatibilities.
 
 ### Entering the Backrooms
 To access the Backrooms, you must **suffocate in a block**. The easiest way to do this is:
