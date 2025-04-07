@@ -17,7 +17,7 @@ The mod is **incompatible with any Fabric shaders mod**, including but not limit
 * Iris Shaders
 * Indium
 * Sodium
-Other shader-related mods may also cause issues. This list will be updated as more incompatibilities are discovered. If you encounter any issues, make an [issue](https://github.com/SpacePotatoee/MinecraftFoundFootage/issues) report.
+Other shader-related mods may also cause issues. This list will be updated as more incompatibilities are discovered. If you encounter any issues, make an [issue](https://github.com/SpacePotatoee/SPBackrooms-Revamped/issues) report.
 
 # Compatibilities
 The following features have been tested and confirmed to work correctly with the mod:
