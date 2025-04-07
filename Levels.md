@@ -11,7 +11,7 @@ Level 0 is a vast environment that mirrors the classic concept of the backrooms.
 To enter Level 0 in the Backrooms, players must **suffocate themselves** in the regular game environment. Upon suffocating, the player will transition through a cutscene. After the cutscene, the player will find themselves at the coordinates `(0, 21, 0)`.
 
 ## Hazards & Entities
-Level 0 is considered to have a **mild hazard level**, with the primary threat being the presence of [skinwalkers](https://github.com/SpacePotatoee/MinecraftFoundFootage/wiki/Entities#skinwalker). The level is also subject to several environmental hazards, such as the fluctuating lighting conditions.
+Level 0 is considered to have a **mild hazard level**, with the primary threat being the presence of [skinwalkers](https://github.com/SpacePotatoee/SPBackrooms-Revamped/wiki/Entities#skinwalker). The level is also subject to several environmental hazards, such as the fluctuating lighting conditions.
 
 ## Events in Level 0
 Level 0 sports the most events that can happen with those being:
@@ -40,7 +40,7 @@ Level 1 is an **ever-expanding underground parking garage**, featuring **concret
 Players can reach Level 1 by **finding and descending the stairs** in **Level 0**. The **spawn location** in Level 1 depends on where the player was positioned on the stairs at the moment of descent but the general spawn area includes the coordinates `(10, 26, 3)`.
 
 ## Hazards & Entities
-Level 1 is considered to have a **mild danger level**. The primary threat occurs during **blackouts**, which cause [Smilers](https://github.com/SpacePotatoee/MinecraftFoundFootage/wiki/Entities#smiler) to spawn.
+Level 1 is considered to have a **mild danger level**. The primary threat occurs during **blackouts**, which cause [Smilers](https://github.com/SpacePotatoee/SPBackrooms-Revamped/wiki/Entities#smiler) to spawn.
 * **Parking Garage:** Open spaces make avoiding Smilers more difficult
 * **Tunnels:** While still dangerous, the tunnels provide better opportunities for evasion.
 
