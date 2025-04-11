@@ -18,6 +18,7 @@ The mod is **incompatible with any Fabric shaders mod**, including but not limit
 * Indium
 * Sodium
 Other shader-related mods may also cause issues. This list will be updated as more incompatibilities are discovered. If you encounter any issues, make an [issue](https://github.com/SpacePotatoee/SPBackrooms-Revamped/issues) report.
+Another know incompatible is any version of **Mac OS**. Mac OS does **not** run on OpenGL which is used for the light rendering of Veil. This incompatibility, and any also rendering related incompatibility, is completely outside of our control and **can not** be fixed!
 
 # Compatibilities
 The following features have been tested and confirmed to work correctly with the mod:
