@@ -69,7 +69,7 @@ There are few events that can happen in Level 2, those being:
 * `LEVEL2_AMBIENCE`, lasting **720 ticks (36 seconds)**
 2. **Warp Event**: Causes visual distortions in the tunnels simulating a shifting environment. This effect lasts for **1200 ticks (60 seconds** before resetting to normal.
 
-# The Poolrooms (Level 3)
+# The Poolrooms (Level 37)
 
 The poolrooms consists of endless corridors, large rooms, and expansive pools, all surrounded by glossy, reflective pool tiles that cover the walls and floors. A unique feature of this level is the inability to use flashlights, as they will malfunction due to water damage. Some sections of the Poolrooms even allow a view of the sky.
 ![image](https://github.com/user-attachments/assets/1f8b4d9e-ef39-4721-917f-fbb46805316d) 
