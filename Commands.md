@@ -9,7 +9,7 @@
 2. **`/backroomsevent <event>`**
    - Triggers a specified event within the current level.
    - Available events and their applicable levels:
-     - **`ambience`**: Level 1, Level 2, The Poolrooms, the Infinite Field
+     - **`ambience`**: Level 1, Level 2, The Poolrooms, The Infinite Field
      - **`blackout`**: Level 0, Level 1
      - **`flicker`**: Level 0, Level 1
      - **`intercom`**: Level 0
