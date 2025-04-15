@@ -43,7 +43,7 @@ You'll know it's working when:
 Multiplayer support is available through several methods:
 
 ### Essential Mod (Recommended)
-The **Essential mod** is the recommended method for multiplayer as it requires **no manual configuration**. Simply install it alongside the mod and start playing with friends instantly.
+The [Essential mod](https://github.com/SpacePotatoee/SPBackrooms-Revamped/wiki/Mod-Info#essential-mod) is the recommended method for multiplayer as it requires **no manual configuration**. Simply install it alongside the mod and start playing with friends instantly.
 
 ### Dedicated Servers & Aternos Support
 We also provide **official support for dedicated servers and Aternos** via our Discord server. Join the community for help with setup and troubleshooting.
