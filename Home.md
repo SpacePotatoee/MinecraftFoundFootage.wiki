@@ -38,3 +38,20 @@ You'll know it's working when:
 * **Press 'R'** (default keybind) to turn on your **flashlight**.
 * The flashlight is **essential** for navigation and survival.
 * **Exception:** The flashlight becomes **unusable** in **The Poolrooms**.
+
+## Multiplayer
+Multiplayer support is available through several methods:
+
+### Essential Mod (Recommended)
+The **Essential mod** is the recommended method for multiplayer as it requires **no manual configuration**. Simply install it alongside the mod and start playing with friends instantly.
+
+### Dedicated Servers & Aternos Support
+We also provide **official support for dedicated servers and Aternos** via our Discord server. Join the community for help with setup and troubleshooting.
+
+#### Aternos Configuration Note
+On Aternos servers, the **default UDP port** used by Simple Voice Chat (`24454`) may not be open—even if the server console claims otherwise. To fix this:
+1. Navigate to the **Simple Voice Chat** configuration file.
+2. Change the port value from `24454` to `-1`.  
+   This tells the mod to use the server’s **current active port** instead.
+
+Once this change is made, **voice chat and multiplayer functionality** should work as intended.
