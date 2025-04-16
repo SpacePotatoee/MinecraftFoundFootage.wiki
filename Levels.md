@@ -88,3 +88,19 @@ The Poolrooms is considered to be **non-hostile**, with no entities appearing in
 2. **Sunset Event:** This event simulates the day-night cycle unique to the Poolrooms and last **200 ticks (10 seconds). \
 When the event starts, the **current Poolrooms time** increases by **0.25**. If the time is exactly **0.0**, it triggers `SUNSET_TRANSITION`. If it reaches **0.25** or **0.5**, it triggers `MIDNIGHT_TRANSITION`. Any other time value results in the `SUNSET_TRANSITION_END`. \
 If the time reaches **1.0**, the cycle resets back to **0.0**, successfully completing the day cycle.
+
+# Infinite Field (Level 4)
+
+The Infinite Field is a vast, open grassland biome that stretches endlessly under a constant daylight sky. The level features rows of weathered **power poles** cutting across a **foggy landscape**, with occasional **structures** resembling those from other levels scattered throughout. Unlike previous levels, the **flashlight regains full functionality** in this environment.
+
+![image](https://github.com/user-attachments/assets/60b601df-a3c9-47b8-a63c-7b354790bbb8)
+(*Screenshot of the Infinite Field and its exit structure*)
+
+## Accessing Infinite Field
+Players can access the Infinite Field by **locating the exit in the Poolrooms**. Upon transition, players awaken in the middle of a grassy plain at approximately `(0, 31, 0)`. To exit, players must find one of the **large concrete structure** that has **stairs** inside of it. These structures can be found before reaching 1000 blocks away from spawn but instead, will not generate with stairs in them. Successfully exiting will return players to the **Overworld**.
+
+## Hazards & Entities
+The Infinite Field is considered **non-hostile**, as no entities spawn in the environment. However, players may still face challenges due to the **scarcity of food sources** and the **long travel distances** required to locate the exit, which can pose a threat to unprepared explorers.
+
+## Events in Infinite Field
+The Infinite Field contains a small chance to trigger **sounds-based events**, during which **alarms, whistling, or an ice cream truck song** will play across the landscape. These are ambient in nature and serve to heighten tension rather than indicate any mechanical hazard or presence of entities.
