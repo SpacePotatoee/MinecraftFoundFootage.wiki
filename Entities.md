@@ -58,12 +58,6 @@ Once it **spots a player**, it unleashes a **horrific scream** and initiates its
 - The **recorded voice clips** and imitated behavior can make it difficult to distinguish from real players.
 - **Avoid excessive interactions** with suspicious entities to delay its transformation.
 
-## Known Issues
-- If a player runs the `/skinwalker <target>` command on themselves in **singleplayer**, they will be **forced to spectate the Skinwalker** with no way to escape. \
-The `/release <target>` command will not work, nor will the player be able to leave the game normally. \
-The only known solution is to **leave the game and never enter the world again**, as rejoining will result in being permanently trapped in spectation mode.
-- If players have already survived an encounter with a Skinwalker once before and encounter a new one in its **passive state**, its **head will be at a 90-degree angle, resting on its shoulder**.
-
 # Smiler
 The Smiler bears the appearance of a **wicked grin and two glowing eyes** and only spawns during the **blackout event** on **Level 1**.
 
