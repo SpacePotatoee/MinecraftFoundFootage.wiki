@@ -3,7 +3,7 @@
 **Thank you to Squidkiller for writing this**
 
 ## Release Information:
-**Current Version:** 1.0.2 \
+**Current Version:** 1.1.0 \
 This wiki is dedicated to the details and documentation of the SPB-Revamped mod for version 1.0.2. Be sure to check for updates and new features in future releases
 
 ## Pages:
