@@ -7,11 +7,11 @@
 This wiki is dedicated to the details and documentation of the SPB-Revamped mod for version 1.0.2. Be sure to check for updates and new features in future releases
 
 ## Pages:
-[Commands](https://github.com/SpacePotatoee/SPBackrooms-Revamped/wiki/Commands) \
-[Entities](https://github.com/SpacePotatoee/SPBackrooms-Revamped/wiki/Entities) \
-[Items](https://github.com/SpacePotatoee/SPBackrooms-Revamped/wiki/Items) \
-[Levels](https://github.com/SpacePotatoee/SPBackrooms-Revamped/wiki/Levels) \
-[Mod Info](https://github.com/SpacePotatoee/SPBackrooms-Revamped/wiki/Mod-Info)
+[[Commands]] \
+[[Entities]] \
+[[Items]] \
+[[Levels]] \
+[[Mod Info|Mod-Info]]
 
 ## Introduction:
 Before playing the mod, make sure to check out the [Mod Info](https://github.com/SpacePotatoee/SPBackrooms-Revamped/wiki/Mod-Info) page for details on dependencies and incompatibilities.
@@ -43,7 +43,7 @@ You'll know it's working when:
 Multiplayer support is available through several methods:
 
 ### Essential Mod (Recommended)
-The [Essential mod](https://github.com/SpacePotatoee/SPBackrooms-Revamped/wiki/Mod-Info#essential-mod) is the recommended method for multiplayer as it requires **no manual configuration**. Simply install it alongside the mod and start playing with friends instantly.
+The [[Essential Mod|Mod-Info#essential-mod]] is the recommended method for multiplayer as it requires **no manual configuration**. Simply install it alongside the mod and start playing with friends instantly.
 
 ### Dedicated Servers & Aternos Support
 We also provide **official support for dedicated servers and Aternos** via our Discord server. Join the community for help with setup and troubleshooting.
