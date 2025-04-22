@@ -1,5 +1,5 @@
 # Welcome to the SPB-Revamped Wiki! 
-![image](https://github.com/user-attachments/assets/ba05ca46-c64c-4081-8d6c-40a844f293d3)
+![image](https://github.com/SpacePotatoee/SPBackrooms-Revamped/blob/master/MinecraftFoundFootage.png)
 **Thank you to Squidkiller for writing this**
 
 ## Release Information:
