@@ -5,7 +5,7 @@ One of the most striking features of the level is the presence of weathered powe
 
 Unlike prior levels, electronic devices—including flashlights—remain fully operational, suggesting a lack of the environmental interference present in more anomalous zones.
 
-<img width="1920" alt="Infinite Field" src="https://github.com/user-attachments/assets/60b601df-a3c9-47b8-a63c-7b354790bbb8" /> *Visual capture of the Infinite Field and an exit structure in the distance.*
+<div align="center"> <img height="500" width="1000" alt="Gas Station" src="https://github.com/user-attachments/assets/60b601df-a3c9-47b8-a63c-7b354790bbb8" /> <p><em>Visual capture of the Infinite Field and an exit structure in the distance.</em></p> </div>
 
 # Access Conditions
 Level 4 is accessed by locating and entering the exit within Level 3 – The Poolrooms. Upon successful transition, subjects awaken in the middle of an open plain at or near coordinate (0, 31, 0). The landscape is fully explorable in all directions, though navigation can be disorienting due to the lack of unique landmarks.
