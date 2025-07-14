@@ -1,6 +1,6 @@
 # Levels Overview
 Each level and dimension in this mod uses procedural generation, creating an infinite environment. The exits within each level often share a similarity, that being stairs, except for **Level 2**. Additionally, each level (except **Level 2** features a combination of **hallways**, **small rooms**, **medium room**, and **large rooms**. \
-In every level, exits can be found approximately **300 blocks** from where you spawn when entering a level, encouraging exploration and adding to the level of difficulty when navigating the environment. \
+In every level, exits can be found approximately **300 blocks** from where you spawn when entering a level, encouraging exploration and adding to the level of difficulty when navigating the environment. 
 
 [Level 0](https://github.com/mporter012/SPB-Revamped_Wiki/wiki/Level-0)
 
