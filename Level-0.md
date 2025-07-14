@@ -3,7 +3,7 @@ Level 0 is widely recognized as the foundational layer of the Backrooms continuu
 
 Visual monotony, coupled with the uniform soundscape, induces a subtle but cumulative dissociative effect over time, which is suspected to impair perception and navigation. The level lacks any distinguishable landmarks, complicating orientation and increasing the risk of becoming permanently lost.
 
-<img width="1920" alt="image" src="https://github.com/user-attachments/assets/ef8b5454-d51e-4f4a-8a0d-46989ab52262" /> *Photographic documentation of Level 0 corridor.*
+<div align="center"> <img height="500" width="1000" alt="image" src="https://github.com/user-attachments/assets/ef8b5454-d51e-4f4a-8a0d-46989ab52262" width="800"/> <p><em>Photographic documentation of Level 0 corridor.</em></p> </div>
 
 # Access Conditions
 Access to Level 0 is achieved through involuntary or induced transition via suffocation in the overworld environment. Subjects who survive the transition report experiencing an abrupt, dreamlike shift before reawakening at the origin point of Level 0. This location is consistent across most cases and appears to be a fixed coordinate in the level’s topology.
