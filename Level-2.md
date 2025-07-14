@@ -3,7 +3,7 @@ Level 2 presents as a singular, endlessly extending linear corridor composed ent
 
 Despite the apparent structural simplicity, explorers frequently report a pervasive sense of unease and spatial repetition, which may be the result of subtle environmental manipulation or psychological feedback from the sterile monotony.
 
-<img width="1920" alt="Level 2" src="https://github.com/user-attachments/assets/2d0be04b-705f-40e2-a994-d10171a3de36" /> *Photographic documentation of the central tunnel in Level 2.*
+<div align="center"> <img height="500" width="1000" alt="Level 2" src="https://github.com/user-attachments/assets/2d0be04b-705f-40e2-a994-d10171a3de36" /> <p><em>Photographic documentation of the central tunnel in Level 2.</em></p> </div>
 
 # Access Conditions
 Level 2 is accessed by descending a staircase located within Level 1. The transition appears seamless, and subjects will typically emerge near the coordinate range of (2, 20, 7). There are no branching paths or discernible intersections within the level.
