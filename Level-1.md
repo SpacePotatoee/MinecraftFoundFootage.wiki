@@ -3,7 +3,7 @@ Level 1 manifests as an extensive, subterranean parking structure of indetermina
 
 The structure appears to obey no consistent architectural logic, with some areas shifting or looping in subtle ways that suggest mild spatial distortion. Scattered puddles across the floor contribute to the soundscape and are theorized to result from condensation or slow internal leaks, though no source has been identified.
 
-<img width="1920" alt="Level 1 - Parking Garage" src="https://github.com/user-attachments/assets/bf067900-3d40-435c-8058-535323a20f21" /> <img width="1920" alt="Level 1 - Tunnels" src="https://github.com/user-attachments/assets/1402dac7-48e2-47bf-8c77-3f5e77aa1af5" /> *Photographic documentation of Level 1 surface and tunnel sectors.*
+<div align="center"> <img height="500" width="1000" alt="Level 1 - Parking Garage" src="https://github.com/user-attachments/assets/bf067900-3d40-435c-8058-535323a20f21" /> <img height="500" width="1000" alt="Level 1 - Tunnels" src="https://github.com/user-attachments/assets/1402dac7-48e2-47bf-8c77-3f5e77aa1af5" /><p><em>Photographic documentation of Level 1 surface and tunnel sectors.</em></p> </div>
 Access Conditions
 Access to Level 1 is achieved by descending a staircase located within Level 0. The transition occurs seamlessly, with players arriving in a randomized but structurally similar section of the garage complex. While the entry coordinates are typically located near (10, 26, 3), actual placement may vary depending on the player’s position at the time of descent.
 
