@@ -43,7 +43,7 @@ You'll know it's working when:
 Multiplayer support is available through several methods:
 
 ### Essential Mod (Recommended)
-The [[Essential Mod|Mod-Info#essential-mod]] is the recommended method for multiplayer as it requires **no manual configuration**. Simply install it alongside the mod and start playing with friends instantly.
+The [[Essential Mod|Mod-Info#essential-mod]] is the recommended method for multiplayer as it requires **no manual configuration**. Simply install it alongside the mod and start playing with friends instantly. If you are encountering issues using Simple Voice Chat, please see below at the **[Aternos Configuration Note](https://github.com/mporter012/SPB-Revamped_Wiki/wiki#aternos-configuration-note)**.
 
 ### Dedicated Servers & Aternos Support
 We also provide **official support for dedicated servers and Aternos** via our Discord server. Join the community for help with setup and troubleshooting.
@@ -54,4 +54,4 @@ On Aternos servers, the **default UDP port** used by Simple Voice Chat (`24454`)
 2. Change the port value from `24454` to `-1`.  
    This tells the mod to use the server’s **current active port** instead.
 
-Once this change is made, **voice chat and multiplayer functionality** should work as intended.
+Once this change is made, **voice chat and multiplayer functionality** should work as intended. However, if it ends up not working, there is not much more that can be done our end. You will have to contact Simple Voice Chat's support team and ask about it there. If you end up getting a solution that works, please contact us so we may post it for others to see.
