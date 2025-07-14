@@ -3,7 +3,8 @@ Level 3, known informally as The Poolrooms, is an expansive and eerily sterile e
 
 A distinctive feature of this level is the inoperability of flashlights. This failure is not anomalous in nature; rather, the pervasive moisture within the environment—particularly the frequent splashing and immersion in water—causes flashlights and other electrical light sources to short circuit and become nonfunctional shortly after arrival. Some chambers feature skylight-like openings that simulate exposure to a dynamic sky, further contributing to the surreal ambiance of the level.
 
-<img width="1920" alt="Poolrooms Main Room" src="https://github.com/user-attachments/assets/1f8b4d9e-ef39-4721-917f-fbb46805316d" /> <img width="1920" alt="Poolrooms Corridor" src="https://github.com/user-attachments/assets/f6c29d5e-ccd6-4f2f-9ee6-35a8320f7ec5" /> *Documented visuals from the primary spawning area and connecting corridors.*
+<div align="center"> <img height="500" width="1000" alt="Poolrooms Main Room" src="https://github.com/user-attachments/assets/1f8b4d9e-ef39-4721-917f-fbb46805316d" /> <p><em>Visual capture of the Infinite Field and an exit structure in the distance.</em></p> </div>
+<div align="center"> <img height="500" width="1000" alt="Poolrooms Cooridor" src="https://github.com/user-attachments/assets/f6c29d5e-ccd6-4f2f-9ee6-35a8320f7ec5" /> <p><em>Visual capture of the Infinite Field and an exit structure in the distance.</em></p> </div>
 
 # Access Conditions
 Access to Level 3 is achieved by noclipping through the floor of the maintenance corridors found in Level 2. Upon transition, subjects will fall approximately 85 vertical meters into a massive, water-filled chamber. Entry coordinates are typically near (16, 93, 16).
