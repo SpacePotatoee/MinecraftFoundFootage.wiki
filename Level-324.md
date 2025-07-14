@@ -1,14 +1,14 @@
 # Surface Region
 Level 324, colloquially referred to as The Forgotten Station, manifests as a solitary gas station structure situated along an endlessly extending two-lane roadway. This road stretches in both cardinal directions with no perceptible terminus. The sky above is locked in a state of perpetual nocturne, casting the entire level in an oppressive and unchanging darkness. The only ambient sound consistently recorded is that of faint, intermittent wind patterns.
 
-<img width="1920" height="1057" alt="image" src="https://github.com/user-attachments/assets/ab1b3d7a-8694-4045-97cc-8ef8328bf3bf" /> *Image capture of the surface gas station structure.*
+<div align="center"> <img height="500" width="1000" alt="Gas Station" src="https://github.com/user-attachments/assets/ab1b3d7a-8694-4045-97cc-8ef8328bf3bf" /> <p><em>Image capture of the surface gas station structure.</em></p> </div>
 
 # Interior Substructure — The Back Room
 A significant portion of Level 324’s anomalous characteristics are attributed to an internal area known as the Back Room, accessible via an unmarked doorway within the gas station's rear corridor. Empirical data regarding this region remains minimal due to repeated expeditionary losses. All exploration teams dispatched into this sub-level have failed to return or communicate post-entry.
 
 Recovered photographic evidence suggests the Back Room comprises a colossal industrial warehouse, supported by massive reinforced concrete columns and illuminated only sporadically by distant, dim light fixtures. The floor is bare concrete, and the vertical space above has not been conclusively measured, giving the impression of infinite vertical expansion into darkness.
 
-<img width="1920" height="1057" alt="image" src="https://github.com/user-attachments/assets/1f1f769b-05de-4c5d-b61f-9042c1e11f24" /> *Recovered photograph from the initial back room incursion.*
+<div align="center"> <img height="500" width="1000" alt="The Back Room" src="https://github.com/user-attachments/assets/1f1f769b-05de-4c5d-b61f-9042c1e11f24" /> <p><em>Recovered photograph from the initial back room incursion.</em></p> </div>
 
 # Known Hazards & Entity Presence
 ## Surface-Level Assessment:
