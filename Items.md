@@ -1,7 +1,6 @@
 # Overview
 Currently, the mod features **two food items: Backshrooms** and **Canned Food**. These items can be found inside **crates** that spawn throughout **Level 0** and **Level 1**.
-![image](https://github.com/user-attachments/assets/430d69c0-6cf8-4ad7-9984-9eff4fd0801a)
-(*Picture of crates inside of Level 1*)
+<div align="center"> <img height="500" width="1000" alt="Food Crates" src="https://github.com/user-attachments/assets/430d69c0-6cf8-4ad7-9984-9eff4fd0801a" /> <p><em>Picture of crates inside of Level 1.</em></p> </div>
 
 # Food Items
 
