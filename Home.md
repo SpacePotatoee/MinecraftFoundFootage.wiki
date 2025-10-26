@@ -45,6 +45,8 @@ Multiplayer support is available through several methods:
 ### Essential Mod (Recommended)
 The [[Essential Mod|Mod-Info#essential-mod]] is the recommended method for multiplayer as it requires **no manual configuration**. Simply install it alongside the mod and start playing with friends instantly. If you are encountering issues using Simple Voice Chat, please see below at the **[Aternos Configuration Note](https://github.com/mporter012/SPB-Revamped_Wiki/wiki#aternos-configuration-note)**.
 
+### Known Simple Voice Chat Issue
+When using Simple Voice Chat, you can come across an issue where no matter what, but all players (except the host) will not be able to connect to the in-game voice chat. To fix this issue, downgrade your version of Simple Voice Chat. This [version](https://cdn.modrinth.com/data/9eGKb6K1/versions/8vW48Tnj/voicechat-fabric-1.20.1-2.5.36.jar) is the only tested version that actually works.
 ### Dedicated Servers & Aternos Support
 We also provide **official support for dedicated servers and Aternos** via our Discord server. Join the community for help with setup and troubleshooting.
 
